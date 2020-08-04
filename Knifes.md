@@ -1,4 +1,4 @@
-This section shows how much attack damage each of the tools does.
+This section shows how much attack damage each of the knives does.
 
 Wooden Knife
   3 Attack Damage
